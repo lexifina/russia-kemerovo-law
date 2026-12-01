@@ -1,6 +1,6 @@
 # Kemerovo Oblast (Kuzbass): catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 31 versions, from 2026-02-06 (latest in force: 2026-11-26) · <http://publication.pravo.gov.ru/documents/block/region42>
+Законы 2026 · 32 versions, from 2026-02-06 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region42>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -61,6 +61,14 @@
 | Закон № 148-ОЗ | [148-oz.md](148-oz.md) | 1 | 2026-11-25 |
 | Закон № 149-ОЗ | [149-oz.md](149-oz.md) | 1 | 2026-11-26 |
 | Закон № 15-ОЗ | [15-oz.md](15-oz.md) | 1 | 2026-03-05 |
+| Закон № 150-ОЗ | [150-oz.md](150-oz.md) | 1 | 2026-11-30 |
+| Закон № 151-ОЗ | [151-oz.md](151-oz.md) | 1 | 2026-11-30 |
+| Закон № 152-ОЗ | [152-oz.md](152-oz.md) | 1 | 2026-11-30 |
+| Закон № 153-ОЗ | [153-oz.md](153-oz.md) | 1 | 2026-11-30 |
+| Закон № 154-ОЗ | [154-oz.md](154-oz.md) | 1 | 2026-11-30 |
+| Закон № 155-ОЗ | [155-oz.md](155-oz.md) | 1 | 2026-11-30 |
+| Закон № 156-ОЗ | [156-oz.md](156-oz.md) | 1 | 2026-11-30 |
+| Закон № 157-ОЗ | [157-oz.md](157-oz.md) | 1 | 2026-11-30 |
 | Закон № 16-ОЗ | [16-oz.md](16-oz.md) | 1 | 2026-03-05 |
 | Закон № 17-ОЗ | [17-oz.md](17-oz.md) | 1 | 2026-03-05 |
 | Закон № 18-ОЗ | [18-oz.md](18-oz.md) | 1 | 2026-03-05 |
