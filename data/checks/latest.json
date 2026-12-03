@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:14:53Z",
+ "generated": "2026-12-03T06:14:30Z",
  "latest": {
   "pravo-kemerovo|russia/kemerovo/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1803,
     "source_in_scope": 1803
    },
-   "check_id": "ru-pravo-kemerovo-20261202T053222Z",
+   "check_id": "ru-pravo-kemerovo-20261203T052933Z",
    "commits": null,
    "corpus": "russia/kemerovo/acts",
    "error": null,
-   "finished": "2026-12-02T05:33:13Z",
+   "finished": "2026-12-03T05:30:23Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region42: 1803 law-type documents listed (every page read); 1803 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1803 law-type documents in block region42; newest published 2026-11-30",
    "source": "pravo-kemerovo",
-   "started": "2026-12-02T05:32:22Z",
+   "started": "2026-12-03T05:29:33Z",
    "unexplained": 0,
    "update": {
     "parts": []
