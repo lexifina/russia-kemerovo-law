@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Kemerovo Oblast (Kuzbass) only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-07 05:37 UTC, Kemerovo Oblast (Kuzbass): Official Internet Portal of Legal Information (region42): 13 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-08 05:36 UTC, Kemerovo Oblast (Kuzbass): Official Internet Portal of Legal Information (region42): 13 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Kemerovo Oblast (Kuzbass): Official Internet Portal of Legal Information (region42)](http://publication.pravo.gov.ru/documents/block/region42) | `zakony-<year>/` | daily | 2026-12-07 05:37 UTC | no change | watched |
+| [Kemerovo Oblast (Kuzbass): Official Internet Portal of Legal Information (region42)](http://publication.pravo.gov.ru/documents/block/region42) | `zakony-<year>/` | daily | 2026-12-08 05:36 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-08 05:35](checks/2026-12.md#ru-pravo-kemerovo-20261208t053539z) | pravo-kemerovo | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-07 05:36](checks/2026-12.md#ru-pravo-kemerovo-20261207t053636z) | pravo-kemerovo | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-06 05:40](checks/2026-12.md#ru-pravo-kemerovo-20261206t054003z) | pravo-kemerovo | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-05 05:42](checks/2026-12.md#ru-pravo-kemerovo-20261205t054205z) | pravo-kemerovo | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
