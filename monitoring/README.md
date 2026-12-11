@@ -4,18 +4,26 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Kemerovo Oblast (Kuzbass) only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-10 00:19 UTC, Kemerovo Oblast (Kuzbass): Official Internet Portal of Legal Information (region42): 13 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-11 15:04 UTC, Kemerovo Oblast (Kuzbass): Official Internet Portal of Legal Information (region42): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Kemerovo Oblast (Kuzbass): Official Internet Portal of Legal Information (region42)](http://publication.pravo.gov.ru/documents/block/region42) | `zakony-<year>/` | daily | 2026-12-10 00:19 UTC | no change | watched |
+| [Kemerovo Oblast (Kuzbass): Official Internet Portal of Legal Information (region42)](http://publication.pravo.gov.ru/documents/block/region42) | `zakony-<year>/` | daily | 2026-12-10 00:19 UTC | the check failed | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:04](checks/2026-12.md#ru-pravo-kemerovo-20261211t150447z) | pravo-kemerovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 14:04](checks/2026-12.md#ru-pravo-kemerovo-20261211t140447z) | pravo-kemerovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 13:05](checks/2026-12.md#ru-pravo-kemerovo-20261211t130507z) | pravo-kemerovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 12:04](checks/2026-12.md#ru-pravo-kemerovo-20261211t120454z) | pravo-kemerovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 11:19](checks/2026-12.md#ru-pravo-kemerovo-20261211t111943z) | pravo-kemerovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 10:04](checks/2026-12.md#ru-pravo-kemerovo-20261211t100448z) | pravo-kemerovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 09:04](checks/2026-12.md#ru-pravo-kemerovo-20261211t090451z) | pravo-kemerovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-11 05:12](checks/2026-12.md#ru-pravo-kemerovo-20261211t051226z) | pravo-kemerovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-10 00:18](checks/2026-12.md#ru-pravo-kemerovo-20261210t001832z) | pravo-kemerovo | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-09 15:26](checks/2026-12.md#ru-pravo-kemerovo-20261209t152627z) | pravo-kemerovo | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-08 05:35](checks/2026-12.md#ru-pravo-kemerovo-20261208t053539z) | pravo-kemerovo | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
