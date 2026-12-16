@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-15T15:08:26Z",
+ "generated": "2026-12-16T15:08:27Z",
  "latest": {
   "pravo-kemerovo|russia/kemerovo/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-kemerovo-20261215T150448Z",
+   "check_id": "ru-pravo-kemerovo-20261216T150445Z",
    "commits": null,
    "corpus": "russia/kemerovo/acts",
    "error": "RuntimeError: russia-kemerovo-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-15T15:04:49Z",
+   "finished": "2026-12-16T15:04:46Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-kemerovo",
-   "started": "2026-12-15T15:04:48Z",
+   "started": "2026-12-16T15:04:45Z",
    "unexplained": 0,
    "verify": null
   }
