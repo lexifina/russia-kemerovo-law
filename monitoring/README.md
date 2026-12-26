@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Kemerovo Oblast (Kuzbass) only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:05 UTC, Kemerovo Oblast (Kuzbass): Official Internet Portal of Legal Information (region42): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:09 UTC, Kemerovo Oblast (Kuzbass): Official Internet Portal of Legal Information (region42): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:09](checks/2026-12.md#ru-pravo-kemerovo-20261226t210953z) | pravo-kemerovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:04](checks/2026-12.md#ru-pravo-kemerovo-20261223t080455z) | pravo-kemerovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:11](checks/2026-12.md#ru-pravo-kemerovo-20261223t051101z) | pravo-kemerovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:05](checks/2026-12.md#ru-pravo-kemerovo-20261222t150504z) | pravo-kemerovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:05](checks/2026-12.md#ru-pravo-kemerovo-20261222t140505z) | pravo-kemerovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:04](checks/2026-12.md#ru-pravo-kemerovo-20261222t130451z) | pravo-kemerovo | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 05:28](checks/2026-11.md#ru-pravo-kemerovo-20261129t052829z) | pravo-kemerovo | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 05:35](checks/2026-11.md#ru-pravo-kemerovo-20261128t053528z) | pravo-kemerovo | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:26](checks/2026-11.md#ru-pravo-kemerovo-20261127t052630z) | pravo-kemerovo | 12 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-kemerovo-law/compare/fc0048626707...2cd53379033c) |
-| [2026-11-26 05:31](checks/2026-11.md#ru-pravo-kemerovo-20261126t053119z) | pravo-kemerovo | 12 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-kemerovo-law/compare/64d5118ef430...05965d500d59) |
-| [2026-11-25 05:36](checks/2026-11.md#ru-pravo-kemerovo-20261125t053621z) | pravo-kemerovo | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 13:45](checks/2026-11.md#ru-pravo-kemerovo-20261124t134527z) | pravo-kemerovo | 13 | 17 | 0 | 0 | 0 (0) | changes found | [4](https://github.com/lexifina/russia-kemerovo-law/compare/398cfcc0f177...5d9617e3033c) |
 
 ## Check it yourself
 
